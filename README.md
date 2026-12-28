@@ -56,7 +56,7 @@ Minecraft Modpack Studio is an independent community project and is not affiliat
 
 ## Project website
 
-The bilingual public project website is published through GitHub Pages:
+The bilingual project website is prepared for GitHub Pages at the following target URL (available after Pages is enabled in repository settings):
 
 https://n3ss-tech.github.io/minecraft-modpack-studio/
 
