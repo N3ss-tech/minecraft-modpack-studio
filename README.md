@@ -53,3 +53,11 @@ This is a personal, non-commercial hobby project. No advertisements, subscriptio
 ## Disclaimer
 
 Minecraft Modpack Studio is an independent community project and is not affiliated with, endorsed by, or sponsored by Mojang, Microsoft, Modrinth, CurseForge, or Overwolf. All third-party names and trademarks belong to their respective owners.
+
+## Project website
+
+The bilingual public project website is published through GitHub Pages:
+
+https://n3ss-tech.github.io/minecraft-modpack-studio/
+
+The site includes the project scope, planned export targets, non-commercial principles, a transparent development status, and links to the format documentation.
