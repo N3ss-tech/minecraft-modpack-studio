@@ -1,0 +1,44 @@
+const translations = {
+  en: {
+    navWorkflow:"Workflow",navExports:"Export formats",navStatus:"Project status",viewCode:"View code",heroEyebrow:"A personal Minecraft tooling project",
+    heroTitle:"Your next<br><em>modpack,</em> better<br>organized.",heroLead:"Research mods, check game and loader compatibility, understand dependencies, and prepare clean exports for the launchers you use.",exploreWorkflow:"Explore the workflow",openRepository:"Open repository",heroNote:"Non-commercial · No mod-file rehosting · User-controlled imports",
+    metricFormats:"export formats planned",metricGame:"game in initial scope",metricRevenue:"monetization planned",statusPrototype:"Prototype stage",metricStatus:"Transparent development status",
+    workflowEyebrow:"The idea",workflowTitle:"From a list of mods<br>to a <em>thoughtful build.</em>",workflowIntro:"The goal is not to dump files into a folder. It is to make each decision traceable, compatible, and easy to review before export.",
+    stepOneTitle:"Find the right mods",stepOneText:"Search supported catalogs and compare project details, game versions, loaders, and release channels.",stepTwoTitle:"Resolve dependencies",stepTwoText:"Identify required libraries, optional dependencies, duplicates, missing files, and incompatible combinations.",stepThreeTitle:"Review the build",stepThreeText:"Produce a clear report of selected versions, known limitations, and checks that still need a real game launch.",stepFourTitle:"Prepare both exports",stepFourText:"Generate separate, launcher-compatible package structures for Modrinth and CurseForge.",plannedTag:"Planned capability",
+    exportsEyebrow:"Two destinations",exportsTitle:"One project.<br><em>Two export formats.</em>",exportsIntro:"The packages are not interchangeable. Each export must follow its platform's own manifest and distribution rules.",
+    modrinthTitle:"Modrinth export",modrinthText:"A package built around modrinth.index.json, with the required metadata and file references for supported projects.",formatSpec:"Read format documentation ↗",curseTitle:"CurseForge export",curseText:"A ZIP containing manifest.json and the overrides/ directory, following CurseForge import conventions.",curseDocs:"Read import documentation ↗",exportNote:"A mod may not be available on both platforms. The project should report that difference instead of silently substituting or misrepresenting files.",
+    statusEyebrow:"No inflated claims",statusTitle:"Built in the open.<br><em>Reported honestly.</em>",statusIntro:"This repository currently contains the project website, documentation, and deployment workflow. It is not yet a working modpack generator.",
+    currentMilestone:"CURRENT MILESTONE",milestoneTitle:"Project foundation",inProgress:"In progress",statusWebsite:"Public project website and repository documentation",done:"Done",statusResearch:"Catalog research and API integration",statusEngine:"Dependency resolver and compatibility checks",statusExport:"Validated .mrpack and CurseForge ZIP generation",planned:"Planned",
+    principlesEyebrow:"Project principles",principlesTitle:"Respect the people<br>who make the mods.",principleOne:"No hosting, mirroring, or re-uploading mod binaries. Imports should use the platform's normal delivery process.",principleTwo:"Respect project authors' distribution permissions and each platform's API terms.",principleThree:"Personal and non-commercial in scope. No ads, subscriptions, paid features, or donations planned.",principleFour:"No automatic installation. The user receives the export files and chooses when and where to import them.",
+    footerText:"An independent personal project. Not affiliated with or endorsed by Mojang, Microsoft, Modrinth, CurseForge, or Overwolf.",privacy:"Privacy",terms:"Project terms"
+  },
+  pt: {
+    navWorkflow:"Etapas",navExports:"Formatos de exportação",navStatus:"Status do projeto",viewCode:"Ver código",heroEyebrow:"Um projeto pessoal de ferramentas para Minecraft",
+    heroTitle:"Seu próximo<br><em>modpack,</em> mais<br>bem organizado.",heroLead:"Pesquise mods, confira a compatibilidade do jogo e do carregador, entenda dependências e prepare exportações organizadas para os launchers que você utiliza.",exploreWorkflow:"Conhecer as etapas",openRepository:"Abrir repositório",heroNote:"Sem fins comerciais · Sem redistribuição de arquivos · Importação sob controle do usuário",
+    metricFormats:"formatos de exportação planejados",metricGame:"jogo no escopo inicial",metricRevenue:"monetização planejada",statusPrototype:"Estágio de protótipo",metricStatus:"Status de desenvolvimento transparente",
+    workflowEyebrow:"A ideia",workflowTitle:"De uma lista de mods<br>a uma <em>montagem cuidadosa.</em>",workflowIntro:"A ideia não é simplesmente jogar arquivos em uma pasta. É tornar cada escolha rastreável, compatível e fácil de revisar antes da exportação.",
+    stepOneTitle:"Encontrar os mods certos",stepOneText:"Pesquisar nos catálogos disponíveis e comparar detalhes dos projetos, versões do jogo, loaders e canais de lançamento.",stepTwoTitle:"Resolver dependências",stepTwoText:"Identificar bibliotecas obrigatórias, dependências opcionais, duplicatas, arquivos ausentes e combinações incompatíveis.",stepThreeTitle:"Revisar a montagem",stepThreeText:"Gerar um relatório claro das versões escolhidas, limitações conhecidas e testes que ainda exigem abrir o jogo de verdade.",stepFourTitle:"Preparar as duas exportações",stepFourText:"Gerar estruturas separadas e compatíveis com os launchers para Modrinth e CurseForge.",plannedTag:"Funcionalidade planejada",
+    exportsEyebrow:"Dois destinos",exportsTitle:"Um projeto.<br><em>Dois formatos de exportação.</em>",exportsIntro:"Os pacotes não são intercambiáveis. Cada exportação precisa seguir o manifesto e as regras de distribuição da sua plataforma.",
+    modrinthTitle:"Exportação Modrinth",modrinthText:"Um pacote baseado em modrinth.index.json, com os metadados e referências de arquivos exigidos para os projetos compatíveis.",formatSpec:"Ler documentação do formato ↗",curseTitle:"Exportação CurseForge",curseText:"Um ZIP contendo manifest.json e a pasta overrides/, seguindo as convenções de importação do CurseForge.",curseDocs:"Ler documentação de importação ↗",exportNote:"Um mod pode não estar disponível nas duas plataformas. O projeto deve informar essa diferença em vez de substituir ou representar arquivos incorretamente.",
+    statusEyebrow:"Sem promessas infladas",statusTitle:"Desenvolvido abertamente.<br><em>Apresentado com honestidade.</em>",statusIntro:"Este repositório contém atualmente o site do projeto, a documentação e o fluxo de publicação. Ele ainda não é um gerador de modpacks funcional.",
+    currentMilestone:"ETAPA ATUAL",milestoneTitle:"Fundação do projeto",inProgress:"Em andamento",statusWebsite:"Site público do projeto e documentação do repositório",done:"Concluído",statusResearch:"Pesquisa de catálogos e integração com APIs",statusEngine:"Resolução de dependências e verificações de compatibilidade",statusExport:"Geração validada de .mrpack e ZIP do CurseForge",planned:"Planejado",
+    principlesEyebrow:"Princípios do projeto",principlesTitle:"Respeitar quem<br>cria os mods.",principleOne:"Não hospedar, espelhar ou reenviar binários dos mods. A importação deve utilizar o processo normal de entrega da plataforma.",principleTwo:"Respeitar as permissões de distribuição dos autores e os termos de API de cada plataforma.",principleThree:"Projeto pessoal e sem fins comerciais. Sem anúncios, assinaturas, recursos pagos ou doações planejadas.",principleFour:"Sem instalação automática. O usuário recebe os arquivos de exportação e escolhe quando e onde importá-los.",
+    footerText:"Projeto pessoal independente. Não afiliado nem endossado por Mojang, Microsoft, Modrinth, CurseForge ou Overwolf.",privacy:"Privacidade",terms:"Termos do projeto"
+  }
+};
+let currentLanguage = "en";
+const switcher = document.getElementById("language-switch");
+function setLanguage(language) {
+  currentLanguage = language;
+  document.documentElement.lang = language === "pt" ? "pt-BR" : "en";
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const key = element.dataset.i18n;
+    if (translations[language][key]) element.innerHTML = translations[language][key];
+  });
+  switcher.innerHTML = language === "en" ? "PT <span> / </span> EN" : "PT <span> / </span> EN";
+  switcher.setAttribute("aria-label", language === "en" ? "Mudar para português" : "Switch to English");
+  switcher.dataset.active = language;
+}
+switcher.addEventListener("click", () => setLanguage(currentLanguage === "en" ? "pt" : "en"));
+document.getElementById("year").textContent = new Date().getFullYear();
+setLanguage("en");
