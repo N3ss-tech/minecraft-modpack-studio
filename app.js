@@ -26,7 +26,7 @@ const translations = {
     footerText:"Projeto pessoal independente. Não afiliado nem endossado por Mojang, Microsoft, Modrinth, CurseForge ou Overwolf.",privacy:"Privacidade",terms:"Termos do projeto"
   }
 };
-let currentLanguage = "en";
+let currentLanguage = "pt";
 const switcher = document.getElementById("language-switch");
 function setLanguage(language) {
   currentLanguage = language;
@@ -41,4 +41,4 @@ function setLanguage(language) {
 }
 switcher.addEventListener("click", () => setLanguage(currentLanguage === "en" ? "pt" : "en"));
 document.getElementById("year").textContent = new Date().getFullYear();
-setLanguage("en");
+setLanguage("pt");
